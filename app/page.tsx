@@ -74,10 +74,10 @@ export default function Home() {
           <h2 id="un-feature-title">Von Bayern zu den Vereinten Nationen – und wie es weitergeht</h2>
           <Link className={styles.unFeatureImageLink} href="/weltweit/un-rueckblick" aria-label="Den Rückblick auf den UN-Dialog 2023 lesen">
             <Image
-              src="/images/un-rueckblick/teaser.jpg"
+              src="/images/un-rueckblick/teaser-ohne-emblem.png"
               alt="Artikelgrafik auf Grundlage eines Originalfotos vom UN-Dialog 2023 mit drei Personen, ergänzten Naturmotiven und dem Artikeltitel"
-              width={1536}
-              height={864}
+              width={1672}
+              height={941}
               sizes="(max-width: 1240px) calc(100vw - 36px), 1240px"
               style={{ width: "100%", height: "auto", display: "block" }}
             />
