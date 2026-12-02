@@ -75,14 +75,14 @@ export default function Home() {
           <Link className={styles.unFeatureImageLink} href="/weltweit/un-rueckblick" aria-label="Den Rückblick auf den UN-Dialog 2023 lesen">
             <Image
               src="/images/un-rueckblick/teaser.jpg"
-              alt="Illustrierte Artikelgrafik zum UN-Dialog 2023 mit drei Personen, einer Pflanze und dem Artikeltitel"
+              alt="Artikelgrafik auf Grundlage eines Originalfotos vom UN-Dialog 2023 mit drei Personen, ergänzten Naturmotiven und dem Artikeltitel"
               width={1536}
               height={864}
               sizes="(max-width: 1240px) calc(100vw - 36px), 1240px"
               style={{ width: "100%", height: "auto", display: "block" }}
             />
           </Link>
-          <p className={styles.unFeatureNote}>Illustration mit KI erstellt; keine offizielle Darstellung der Vereinten Nationen.</p>
+          <p className={styles.unFeatureNote}>Artikelgrafik auf Grundlage eines echten Fotos aus dem Bestand des Autors, mit KI weitergestaltet. Keine offizielle Darstellung der Vereinten Nationen.</p>
           <Link className={styles.button} href="/weltweit/un-rueckblick">Den ganzen Artikel lesen →</Link>
         </div>
       </section>
