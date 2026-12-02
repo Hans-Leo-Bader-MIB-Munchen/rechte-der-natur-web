@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import SiteHeader from "./components/SiteHeader";
 import BrandMark from "./components/BrandMark";
 import styles from "./page.module.css";
@@ -64,6 +65,25 @@ export default function Home() {
               <p>{item.text}</p>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className={styles.unFeature} aria-labelledby="un-feature-title">
+        <div className={styles.unFeatureInner}>
+          <p className={styles.label}>Internationaler Austausch · Rückblick</p>
+          <h2 id="un-feature-title">Von Bayern zu den Vereinten Nationen – und wie es weitergeht</h2>
+          <Link className={styles.unFeatureImageLink} href="/weltweit/un-rueckblick" aria-label="Den Rückblick auf den UN-Dialog 2023 lesen">
+            <Image
+              src="/images/un-rueckblick/teaser.jpg"
+              alt="Illustrierte Artikelgrafik zum UN-Dialog 2023 mit drei Personen, einer Pflanze und dem Artikeltitel"
+              width={1536}
+              height={864}
+              sizes="(max-width: 1240px) calc(100vw - 36px), 1240px"
+              style={{ width: "100%", height: "auto", display: "block" }}
+            />
+          </Link>
+          <p className={styles.unFeatureNote}>Illustration mit KI erstellt; keine offizielle Darstellung der Vereinten Nationen.</p>
+          <Link className={styles.button} href="/weltweit/un-rueckblick">Den ganzen Artikel lesen →</Link>
         </div>
       </section>
 
