@@ -2,7 +2,25 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import SiteHeader from "../../components/SiteHeader";
-export const metadata: Metadata = { title: "Von Bayern zu den Vereinten Nationen – und wie es weitergeht", robots: { index: false, follow: false } };
+const articleTitle = "Von Bayern zu den Vereinten Nationen – und wie es weitergeht";
+const articleDescription = "Ein persönlicher Rückblick auf den UN-Dialog 2023, den Besuch in Tamaqua und die nächsten Schritte für Rechte der Natur in Bayern.";
+const articleUrl = "https://rechtedernatur.de/weltweit/un-rueckblick";
+const articleImage = "/images/un-rueckblick/un-dialog-brandl.jpg";
+export const metadata: Metadata = {
+  title: articleTitle,
+  description: articleDescription,
+  alternates: { canonical: articleUrl },
+  robots: { index: true, follow: true },
+  openGraph: {
+    title: articleTitle,
+    description: articleDescription,
+    type: "article",
+    url: articleUrl,
+    siteName: "Rechte der Natur",
+    images: [{ url: articleImage, width: 1600, height: 903, alt: "Hans Leo Bader beim UN-Dialog „Harmony with Nature“ 2023. Foto: Harald Brandl." }],
+  },
+  twitter: { card: "summary_large_image", title: articleTitle, description: articleDescription, images: [articleImage] },
+};
 export default function UnRueckblick() { return (<main><SiteHeader section="Weltweit" claimLead="Rechte der Natur" claimTrail="Internationaler Austausch" /><article style={{maxWidth:"760px",margin:"0 auto",padding:"3rem 1.25rem",lineHeight:1.75,overflowWrap:"anywhere"}}><Link href="/weltweit">← Weltweit</Link><h1>Von Bayern zu den Vereinten Nationen – und wie es weitergeht</h1><p>Hans Leo Bader</p><figure style={{margin:"2rem 0"}}><Image src="/images/un-rueckblick/un-dialog-brandl.jpg" width={1600} height={903} alt="Hans Leo Bader beim UN-Dialog „Harmony with Nature“, New York, 24. April 2023. Foto: Harald Brandl." sizes="(max-width: 760px) calc(100vw - 40px), 760px" style={{width:"100%",height:"auto",display:"block"}} /><figcaption style={{fontSize:"0.9rem",lineHeight:1.5,marginTop:"0.5rem",color:"#555"}}>Hans Leo Bader beim UN-Dialog „Harmony with Nature“, New York, 24. April 2023. Foto: Harald Brandl.</figcaption></figure>
 <p>Was 2017 mit der Idee begann, die Rechte der Natur in der Bayerischen Verfassung zu verankern, führte mich im April 2023 bis zu den Vereinten Nationen nach New York. In diesen sechs Jahren entwickelte sich aus einer bayerischen Initiative ein Austausch mit Menschen aus unterschiedlichen Teilen der Welt, die sich mit einer gemeinsamen Frage beschäftigen: Wie können wir unser Zusammenleben so gestalten, dass auch die natürliche Mitwelt mit ihren eigenen Rechten berücksichtigt wird? Eine besondere Station auf dieser Reise war die kleine Stadt Tamaqua in Pennsylvania.</p>
 <h2 style={{marginTop:"2rem"}}>Tamaqua: Ein frühes Beispiel aus den USA</h2>
